@@ -100,3 +100,6 @@ all the people who helped me on slack .
 |tax and shipping | -| -| $3.24|
 | total cost |- | - | $36.07 |
 
+## build
+
+build in progress , will be updated before jan 25 2027 . 
